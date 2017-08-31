@@ -37,7 +37,8 @@ PYTHON (Flask)
 ### Running Spring Boot Server.
 
 1. Download the source code from github.
-2. Run the Following Commands:
+2. Go to downloaded project's root folder.
+3. Run the Following Commands:
 > mvn clean install 
 
 > mvn spring-boot:run
