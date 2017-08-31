@@ -1,7 +1,5 @@
-Welcome to the Science Gateway Architecture Fall 2017 wiki!
+# Welcome to the **Science Gateway Architecture** Fall 2017 wiki!
 
-
-# SCIENCE GATEWAY ARCHITECTURE
 
 ## Assignment 1
 
