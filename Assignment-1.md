@@ -71,9 +71,7 @@ PYTHON (Flask)
 6. Clicking "Get Greetings from Python MicroService" will get the greeting from python server.
 7. Clicking "Get Cars as Json from Python Server" will get JSON from Python server, stringifies and embeds in the html.
 
-## Contact
 
-> Please **let me know** if you have any troube regrading starting of the microservices or the client.
 
 
 
