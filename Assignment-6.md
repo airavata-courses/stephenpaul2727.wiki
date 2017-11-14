@@ -1,5 +1,3 @@
-# Assignment 6
-
 ## Issue Description:
 
 **Make Changes to the group creation UI in the Django Portal of Airavata Gateway**
