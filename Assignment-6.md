@@ -13,10 +13,7 @@
 * Use Vuex to have a common store to promote scalability of the application instead of passing props around.
 * Refactor UI using bootstrap-vue instead of bootstrap for the existing groups.
 
-
-##  Things Remaining for next week:
-* Write Code.
-* Raise a new pull request with changes after verifying with Marcus. 
-
+## Pull Request
+https://github.com/apache/airavata-django-portal/pull/4
 
 
