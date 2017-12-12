@@ -6,9 +6,6 @@
 
 This final report addresses all the issues/features that I have worked on throughout Fall 2017 as a part of Science Gateway Architecture Course. This Wiki will also touch the surface of each issue about aspects like Problem Statement, Solution Method, Evaluations, Recommendations, and list of contributions to each issue in particular.
 
-## Git Commits  
-Please find my commit history [here](https://github.com/apache/airavata/commits/develop?author=sachinkariyattin)
-
 ## Assignment 3
 
 ### Problem Statement  
