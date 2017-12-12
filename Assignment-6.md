@@ -1,6 +1,6 @@
-JIRA ISSUE: https://issues.apache.org/jira/browse/AIRAVATA-2610
-
 ## Issue Description:
+
+JIRA ISSUE: https://issues.apache.org/jira/browse/AIRAVATA-2610
 
 **Make Changes to the group creation UI in the Django Portal of Airavata Gateway**
 
