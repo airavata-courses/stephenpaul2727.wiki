@@ -82,14 +82,14 @@ Both the above-mentioned issues go hand-in-hand with each other. 2nd Issue is de
 ### Solution Method  
 **Pull Request:** https://github.com/apache/airavata-php-gateway/pull/77  (**_Merged_**)
 
-[[https://github.com/airavata-courses/stephenpaul2727/blob/master/Assignment1/images/assignment51.png]]
+[[https://github.com/airavata-courses/stephenpaul2727/blob/master/Assignment1/images/assignment52.png]]
 
 ** ISSUE 2279 **
 This is an improvement to the existing Credential Store Implementation in Airavata PHP Gateway inside Admin Dashboard Module. Currently, each credential doesn't have an admin defined description. Instead, it has a token value which doesn't detail much about each key. 
 
 I changed the User Interface to make the admin have the ability to provide a description for each SSH token as well as password credential (which should be unique). I also added the ability for admin to copy the ssh token field as it is prevented to be selected by default. I also added back-end code in various places to support the front-end operations. Also, Successfully integrated with Airavata API.
 
-[[https://github.com/airavata-courses/stephenpaul2727/blob/master/Assignment1/images/assignment52.png]]
+[[https://github.com/airavata-courses/stephenpaul2727/blob/master/Assignment1/images/assignment51.png]]
 
 ** ISSUE 2280 **
 
@@ -158,8 +158,6 @@ Continuation of the work on Groups UI Using the Vue Components as well as levera
 
 ### Solution Method  
 **Pull Request:** https://github.com/apache/airavata-django-portal/pull/6  
-
-[[https://github.com/airavata-courses/sachinkariyattin/blob/master/Assignment%201/images/group-manager.png]]
 
 * Added Models for the groups UI on the front end of Django Portal.
 * Added Paginators on the backend of Django Portal.
