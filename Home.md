@@ -60,7 +60,7 @@ https://github.com/airavata-courses/stephenpaul2727/wiki/Assignment-4
 ## Assignment 5
 
 ### Problem Statement  
-> ** AIRAVATA-PHP-GATEWAY-PORTAL **
+> **AIRAVATA-PHP-GATEWAY-PORTAL** 
 
 **Issue Type:** Improvement
 
@@ -104,7 +104,7 @@ https://github.com/airavata-courses/stephenpaul2727/wiki/Assignment-5
 ## Assignment 6
 
 ### Problem Statement  
-> **AIRAVATA-DJANGO-PORTAL**
+> **AIRAVATA-DJANGO-PORTAL** 
 
 **Issue Type:** Improvement
 
