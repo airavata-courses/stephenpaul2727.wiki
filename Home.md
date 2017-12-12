@@ -136,7 +136,7 @@ Progress will be continued in Assignment 7
 The initialized Vue App with new components was tested in local using fake data. The user interface is looking as expected.
 
 ### Related Wiki  
-https://github.com/airavata-courses/stephenpaul/wiki/Assignment-6
+https://github.com/airavata-courses/stephenpaul2727/wiki/Assignment-6
 
 ## Assignment 7
 
