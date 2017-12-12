@@ -27,7 +27,7 @@ Currently, In edit mode, the user can enter values greater than the maximum limi
 
 The codebase is complex and I have to delve deep into code snippets in various areas to know the issue. But the issue seems to be rather simple. JQuery seems to be disabled for the experiment edit page. As the code validating those fields is populated by JQuery, It has to be enabled on that page. When JQuery is included, the page seems to be overwriting the fields with default values. Instead, I had to store the previously given values in a hidden field and overwrite the fields again using JQuery on page Load.
 
-[[https://github.com/airavata-courses/sachinkariyattin/blob/master/Assignment%201/images/dashboard.PNG]]
+[[https://github.com/airavata-courses/stephenpaul2727/blob/master/Assignment1/images/assignment3.png]]
 
 ### Evaluation and Recommendations
 Jquery is disabled for a particular code chunk which seemed to cause this problem of validation. As JQuery is used for validation, Absence of JQuery scripts made the validation fail. I added the script files which resulted in another issue. It seems the values are being set to default instead of the previous values set in create phase. I included a script for jquery to update values of CPU Count, Node Count, Wall Time and Physical Memory to previously set values on page load. This fix has been merged with **Master Branch** of Apache Airavata PHP Gateway.
@@ -49,7 +49,7 @@ In Users Listing Page, Each user should have their first name, last name, and em
 ### Solution Method   
 **Pull Request:** https://github.com/apache/airavata-php-gateway/pull/73 (**_Merged_**)
 
-[[https://github.com/airavata-courses/sachinkariyattin/blob/master/Assignment%201/images/custom-dashboard.png]]
+[[https://github.com/airavata-courses/stephenpaul2727/blob/master/Assignment1/images/assignment4.png]]
 
 As the Airavata API has endpoints which will provide each user's information in detail like first name, last name and email, I Leveraged it on the back-end, modified keycloak and passed them on to front-end to successfully display the table listing with additional fields.
 As there is an additional roles filter, I also need to change the code in another place 'IamAdminServiceUtilities' to also return user's information like first name, last name, email to front-end. This improvement has been made and is merged with ** Develop Branch **.
@@ -82,10 +82,14 @@ Both the above-mentioned issues go hand-in-hand with each other. 2nd Issue is de
 ### Solution Method  
 **Pull Request:** https://github.com/apache/airavata-php-gateway/pull/77  (**_Merged_**)
 
+[[https://github.com/airavata-courses/stephenpaul2727/blob/master/Assignment1/images/assignment51.png]]
+
 ** ISSUE 2279 **
 This is an improvement to the existing Credential Store Implementation in Airavata PHP Gateway inside Admin Dashboard Module. Currently, each credential doesn't have an admin defined description. Instead, it has a token value which doesn't detail much about each key. 
 
 I changed the User Interface to make the admin have the ability to provide a description for each SSH token as well as password credential (which should be unique). I also added the ability for admin to copy the ssh token field as it is prevented to be selected by default. I also added back-end code in various places to support the front-end operations. Also, Successfully integrated with Airavata API.
+
+[[https://github.com/airavata-courses/stephenpaul2727/blob/master/Assignment1/images/assignment52.png]]
 
 ** ISSUE 2280 **
 
@@ -117,7 +121,7 @@ Add UI for performing CRUD operations on the groups UI.
 Add Pagination to the back-end Django modules for groups as well as write models for groups in the frontend.
 Integrate the backend groups with Airavata API Endpoints.
 
-[[https://github.com/airavata-courses/sachinkariyattin/blob/master/Assignment%201/images/sharing.PNG]]
+[[https://github.com/airavata-courses/stephenpaul2727/blob/master/Assignment1/images/assignment6.png]]
 
 ### Solution Method  
 **Pull Request:**   https://github.com/apache/airavata-django-portal/pull/4
